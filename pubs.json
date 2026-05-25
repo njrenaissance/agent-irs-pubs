@@ -1,0 +1,92 @@
+[
+  {
+    "id": "p17",
+    "title": "Your Federal Income Tax (For Individuals)",
+    "description": "General individual income tax guide — filing status, deductions, credits, tax tables.",
+    "html_url": "https://www.irs.gov/publications/p17"
+  },
+  {
+    "id": "p334",
+    "title": "Tax Guide for Small Business",
+    "description": "Sole proprietorships and self-employed individuals.",
+    "html_url": "https://www.irs.gov/publications/p334"
+  },
+  {
+    "id": "p463",
+    "title": "Travel, Gift, and Car Expenses",
+    "description": "Business travel, meals, gifts, vehicle expense rules.",
+    "html_url": "https://www.irs.gov/publications/p463"
+  },
+  {
+    "id": "p502",
+    "title": "Medical and Dental Expenses",
+    "description": "Itemized medical and dental deduction rules.",
+    "html_url": "https://www.irs.gov/publications/p502"
+  },
+  {
+    "id": "p503",
+    "title": "Child and Dependent Care Expenses",
+    "description": "Dependent care credit rules.",
+    "html_url": "https://www.irs.gov/publications/p503"
+  },
+  {
+    "id": "p505",
+    "title": "Tax Withholding and Estimated Tax",
+    "description": "Withholding, estimated tax payments, underpayment penalties.",
+    "html_url": "https://www.irs.gov/publications/p505"
+  },
+  {
+    "id": "p525",
+    "title": "Taxable and Nontaxable Income",
+    "description": "What counts as income and what does not.",
+    "html_url": "https://www.irs.gov/publications/p525"
+  },
+  {
+    "id": "p526",
+    "title": "Charitable Contributions",
+    "description": "Charitable deduction rules, qualified organizations, percentage limits.",
+    "html_url": "https://www.irs.gov/publications/p526"
+  },
+  {
+    "id": "p527",
+    "title": "Residential Rental Property",
+    "description": "Rental income, expenses, depreciation rules.",
+    "html_url": "https://www.irs.gov/publications/p527"
+  },
+  {
+    "id": "p529",
+    "title": "Miscellaneous Deductions",
+    "description": "Itemized deductions outside the major categories.",
+    "html_url": "https://www.irs.gov/publications/p529"
+  },
+  {
+    "id": "p535",
+    "title": "Business Expenses",
+    "description": "Deductible business expenses (historical reference).",
+    "html_url": "https://www.irs.gov/publications/p535"
+  },
+  {
+    "id": "p538",
+    "title": "Accounting Periods and Methods",
+    "description": "Tax year, accounting method, change of accounting method.",
+    "html_url": "https://www.irs.gov/publications/p538"
+  },
+  {
+    "id": "p550",
+    "title": "Investment Income and Expenses",
+    "description": "Interest, dividends, capital gains, investment expenses.",
+    "html_url": "https://www.irs.gov/publications/p550"
+  },
+  {
+    "id": "p590a",
+    "title": "Contributions to Individual Retirement Arrangements (IRAs)",
+    "description": "Traditional and Roth IRA contribution rules and limits.",
+    "html_url": "https://www.irs.gov/publications/p590a"
+  },
+  {
+    "id": "p590b",
+    "title": "Distributions from Individual Retirement Arrangements (IRAs)",
+    "description": "IRA distribution rules, RMDs, early withdrawal penalties.",
+    "html_url": "https://www.irs.gov/publications/p590b"
+  }
+]
